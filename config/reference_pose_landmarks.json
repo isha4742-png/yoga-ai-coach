@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "description": "Normalized reference pose landmarks (x,y in 0-1 image space). Used by comparison_engine.py.",
+  "poses": {
+    "Mountain Pose": {
+      "landmarks": {
+        "nose": { "x": 0.5, "y": 0.12, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.42, "y": 0.26, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.58, "y": 0.26, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.40, "y": 0.38, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.60, "y": 0.38, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.38, "y": 0.50, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.62, "y": 0.50, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.44, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.56, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.44, "y": 0.70, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.56, "y": 0.70, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.44, "y": 0.90, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.56, "y": 0.90, "z": 0.0, "visibility": 1.0 }
+      }
+    },
+    "Tree Pose": {
+      "landmarks": {
+        "nose": { "x": 0.5, "y": 0.12, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.42, "y": 0.26, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.58, "y": 0.26, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.40, "y": 0.36, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.60, "y": 0.34, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.46, "y": 0.22, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.54, "y": 0.20, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.44, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.56, "y": 0.50, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.44, "y": 0.70, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.62, "y": 0.58, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.44, "y": 0.90, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.52, "y": 0.62, "z": 0.0, "visibility": 1.0 }
+      }
+    },
+    "Warrior I": {
+      "landmarks": {
+        "nose": { "x": 0.5, "y": 0.10, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.42, "y": 0.22, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.58, "y": 0.22, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.38, "y": 0.12, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.62, "y": 0.12, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.36, "y": 0.04, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.64, "y": 0.04, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.40, "y": 0.50, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.56, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.36, "y": 0.66, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.58, "y": 0.72, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.34, "y": 0.88, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.60, "y": 0.90, "z": 0.0, "visibility": 1.0 }
+      }
+    },
+    "Warrior II": {
+      "landmarks": {
+        "nose": { "x": 0.5, "y": 0.14, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.38, "y": 0.28, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.62, "y": 0.28, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.22, "y": 0.30, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.78, "y": 0.30, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.12, "y": 0.32, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.88, "y": 0.32, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.40, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.58, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.34, "y": 0.68, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.62, "y": 0.74, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.32, "y": 0.88, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.64, "y": 0.90, "z": 0.0, "visibility": 1.0 }
+      }
+    },
+    "Triangle Pose": {
+      "landmarks": {
+        "nose": { "x": 0.46, "y": 0.20, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.40, "y": 0.30, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.58, "y": 0.28, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.28, "y": 0.38, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.72, "y": 0.24, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.22, "y": 0.72, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.78, "y": 0.18, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.42, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.56, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.40, "y": 0.72, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.58, "y": 0.72, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.38, "y": 0.90, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.60, "y": 0.90, "z": 0.0, "visibility": 1.0 }
+      }
+    },
+    "Downward Dog": {
+      "landmarks": {
+        "nose": { "x": 0.5, "y": 0.42, "z": 0.0, "visibility": 1.0 },
+        "left_shoulder": { "x": 0.44, "y": 0.36, "z": 0.0, "visibility": 1.0 },
+        "right_shoulder": { "x": 0.56, "y": 0.36, "z": 0.0, "visibility": 1.0 },
+        "left_elbow": { "x": 0.40, "y": 0.44, "z": 0.0, "visibility": 1.0 },
+        "right_elbow": { "x": 0.60, "y": 0.44, "z": 0.0, "visibility": 1.0 },
+        "left_wrist": { "x": 0.36, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "right_wrist": { "x": 0.64, "y": 0.52, "z": 0.0, "visibility": 1.0 },
+        "left_hip": { "x": 0.46, "y": 0.30, "z": 0.0, "visibility": 1.0 },
+        "right_hip": { "x": 0.54, "y": 0.30, "z": 0.0, "visibility": 1.0 },
+        "left_knee": { "x": 0.44, "y": 0.48, "z": 0.0, "visibility": 1.0 },
+        "right_knee": { "x": 0.56, "y": 0.48, "z": 0.0, "visibility": 1.0 },
+        "left_ankle": { "x": 0.42, "y": 0.62, "z": 0.0, "visibility": 1.0 },
+        "right_ankle": { "x": 0.58, "y": 0.62, "z": 0.0, "visibility": 1.0 }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+
+venv/
+env/
+python.exe
+pythonw.exe
+pyvenv.cfg
+
+.vscode/
+tempCodeRunnerFile.py
+
+.env
+
+# Local user data (do not publish credentials)
+users.json
+.yoga_auth_prefs.json
+*.db
+progress.db
+sessions.db

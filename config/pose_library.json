@@ -1,0 +1,2708 @@
+[
+  {
+    "name": "Mountain Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Foundational standing posture for alignment and grounding.",
+    "benefits": [
+      "Improves posture",
+      "Builds stability",
+      "Calms the mind"
+    ],
+    "common_mistakes": [
+      "Locked knees",
+      "Raised shoulders",
+      "Leaning forward"
+    ],
+    "variations": [
+      "Arms overhead",
+      "Prayer hands",
+      "Eyes closed"
+    ]
+  },
+  {
+    "name": "Tree Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          45,
+          90
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          90,
+          135
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "One-leg balance pose developing focus and stability.",
+    "benefits": [
+      "Strengthens legs",
+      "Improves balance",
+      "Builds concentration"
+    ],
+    "common_mistakes": [
+      "Hip tilting",
+      "Foot on knee joint",
+      "Tense shoulders"
+    ],
+    "variations": [
+      "Toe on floor",
+      "Hands at chest",
+      "Arms wide"
+    ]
+  },
+  {
+    "name": "Warrior I",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Strong lunge with arms overhead.",
+    "benefits": [
+      "Leg strength",
+      "Opens hips and chest",
+      "Builds stamina"
+    ],
+    "common_mistakes": [
+      "Knee collapsing inward",
+      "Overarching back",
+      "Heel lifting"
+    ],
+    "variations": [
+      "Shorter stance",
+      "Hands on hips",
+      "Chair support"
+    ]
+  },
+  {
+    "name": "Warrior II",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          90,
+          180
+        ],
+        "right": [
+          90,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Wide stance with arms extended horizontally.",
+    "benefits": [
+      "Leg and core strength",
+      "Shoulder endurance",
+      "Body awareness"
+    ],
+    "common_mistakes": [
+      "Torso leaning",
+      "Knee past ankle",
+      "Dropped back arm"
+    ],
+    "variations": [
+      "Shorter stance",
+      "Lower arms",
+      "Wall support"
+    ]
+  },
+  {
+    "name": "Warrior III",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          40,
+          90
+        ]
+      },
+      "spine": [
+        10,
+        40
+      ]
+    },
+    "description": "Balancing pose with torso parallel to floor.",
+    "benefits": [
+      "Balance and focus",
+      "Strengthens standing leg",
+      "Core stability"
+    ],
+    "common_mistakes": [
+      "Dropped hip",
+      "Rounded back",
+      "Bent standing knee"
+    ],
+    "variations": [
+      "Hands on blocks",
+      "Arms back",
+      "Wall tap"
+    ]
+  },
+  {
+    "name": "Triangle Pose",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          90,
+          180
+        ],
+        "right": [
+          90,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        60,
+        90
+      ]
+    },
+    "description": "Lateral standing stretch lengthening both sides.",
+    "benefits": [
+      "Hamstring stretch",
+      "Hip mobility",
+      "Spinal awareness"
+    ],
+    "common_mistakes": [
+      "Collapsed chest",
+      "Locked knee",
+      "Neck strain"
+    ],
+    "variations": [
+      "Block under hand",
+      "Hand on hip",
+      "Short stance"
+    ]
+  },
+  {
+    "name": "Extended Side Angle",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          90,
+          150
+        ],
+        "right": [
+          90,
+          150
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        70,
+        95
+      ]
+    },
+    "description": "Deep side lunge with arm reaching overhead.",
+    "benefits": [
+      "Side body stretch",
+      "Leg strength",
+      "Opens groin"
+    ],
+    "common_mistakes": [
+      "Knee collapsing",
+      "Shoulder shrugging",
+      "Shortened spine"
+    ],
+    "variations": [
+      "Forearm on thigh",
+      "Block support",
+      "Top arm down"
+    ]
+  },
+  {
+    "name": "Revolved Triangle",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          80,
+          160
+        ],
+        "right": [
+          80,
+          160
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        50,
+        80
+      ]
+    },
+    "description": "Twisting standing pose combining forward fold and rotation.",
+    "benefits": [
+      "Spinal twist",
+      "Hamstring length",
+      "Balance"
+    ],
+    "common_mistakes": [
+      "Rounded spine",
+      "Locked knees",
+      "Rushing the twist"
+    ],
+    "variations": [
+      "Block inside foot",
+      "Micro-bend knees",
+      "Gaze down"
+    ]
+  },
+  {
+    "name": "Half Moon Pose",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          90,
+          180
+        ],
+        "right": [
+          90,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        70,
+        100
+      ]
+    },
+    "description": "Balancing pose opening hips with one leg lifted.",
+    "benefits": [
+      "Balance",
+      "Hip opening",
+      "Core engagement"
+    ],
+    "common_mistakes": [
+      "Dropped lifted hip",
+      "Hyperextended knee",
+      "Gaze instability"
+    ],
+    "variations": [
+      "Block under hand",
+      "Bent standing knee",
+      "Wall support"
+    ]
+  },
+  {
+    "name": "Downward Dog",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          150,
+          180
+        ],
+        "right": [
+          150,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          160,
+          180
+        ],
+        "right": [
+          160,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          90,
+          135
+        ]
+      },
+      "spine": [
+        100,
+        120
+      ]
+    },
+    "description": "Inverted V-shape posture common in vinyasa flows.",
+    "benefits": [
+      "Spinal length",
+      "Hamstring stretch",
+      "Shoulder strength"
+    ],
+    "common_mistakes": [
+      "Rounded back",
+      "Weight too forward",
+      "Locked knees"
+    ],
+    "variations": [
+      "Bent-knee dog",
+      "Blocks under hands",
+      "Wall dog"
+    ]
+  },
+  {
+    "name": "Forward Fold",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          160,
+          180
+        ],
+        "right": [
+          160,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          100
+        ],
+        "right": [
+          60,
+          100
+        ]
+      },
+      "spine": [
+        40,
+        70
+      ]
+    },
+    "description": "Standing forward bend releasing the back body.",
+    "benefits": [
+      "Hamstring stretch",
+      "Calms nervous system",
+      "Releases neck"
+    ],
+    "common_mistakes": [
+      "Rounding from lumbar",
+      "Locked knees",
+      "Weight on toes"
+    ],
+    "variations": [
+      "Bent knees",
+      "Half lift between folds",
+      "Wide stance"
+    ]
+  },
+  {
+    "name": "Chair Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          130
+        ],
+        "right": [
+          90,
+          130
+        ]
+      },
+      "spine": [
+        80,
+        95
+      ]
+    },
+    "description": "Squat-like pose building heat in legs and core.",
+    "benefits": [
+      "Quad strength",
+      "Glute activation",
+      "Ankle mobility"
+    ],
+    "common_mistakes": [
+      "Knees past toes",
+      "Arched lower back",
+      "Lifted heels"
+    ],
+    "variations": [
+      "Hands at heart",
+      "Heels on blanket",
+      "Wall sit"
+    ]
+  },
+  {
+    "name": "Low Lunge",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        100
+      ]
+    },
+    "description": "Grounded lunge opening hip flexors.",
+    "benefits": [
+      "Hip flexor stretch",
+      "Balance",
+      "Leg strength"
+    ],
+    "common_mistakes": [
+      "Front knee forward",
+      "Sagging back knee",
+      "Tight shoulders"
+    ],
+    "variations": [
+      "Back knee padded",
+      "Hands on blocks",
+      "Twisted lunge"
+    ]
+  },
+  {
+    "name": "High Lunge",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        100
+      ]
+    },
+    "description": "Upright lunge with back leg straight and lifted heel.",
+    "benefits": [
+      "Leg power",
+      "Hip opening",
+      "Core stability"
+    ],
+    "common_mistakes": [
+      "Front knee cave",
+      "Short stance",
+      "Compressed lower back"
+    ],
+    "variations": [
+      "Hands on hips",
+      "Arms overhead",
+      "Block beside foot"
+    ]
+  },
+  {
+    "name": "Goddess Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          90,
+          150
+        ],
+        "right": [
+          90,
+          150
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          130
+        ],
+        "right": [
+          90,
+          130
+        ]
+      },
+      "spine": [
+        85,
+        100
+      ]
+    },
+    "description": "Wide squat with turned-out knees and strong legs.",
+    "benefits": [
+      "Inner thigh strength",
+      "Hip opening",
+      "Grounding"
+    ],
+    "common_mistakes": [
+      "Knees rolling in",
+      "Collapsed chest",
+      "Heels lifting"
+    ],
+    "variations": [
+      "Hands on thighs",
+      "Elbows wide",
+      "Heel lift pulses"
+    ]
+  },
+  {
+    "name": "Garland Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          130
+        ],
+        "right": [
+          90,
+          130
+        ]
+      },
+      "spine": [
+        70,
+        95
+      ]
+    },
+    "description": "Deep squat with hips low and heels grounded.",
+    "benefits": [
+      "Ankle mobility",
+      "Hip opening",
+      "Digestive support"
+    ],
+    "common_mistakes": [
+      "Heels off floor",
+      "Rounded upper back",
+      "Knees tracking"
+    ],
+    "variations": [
+      "Heels on rolled mat",
+      "Hands in prayer",
+      "Block under seat"
+    ]
+  },
+  {
+    "name": "Eagle Pose",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          45,
+          90
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          135
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Balance pose wrapping arms and legs for focus.",
+    "benefits": [
+      "Balance",
+      "Shoulder mobility",
+      "Hip stability"
+    ],
+    "common_mistakes": [
+      "Unwrapped balance",
+      "Squatting too low",
+      "Tense jaw"
+    ],
+    "variations": [
+      "Toe on floor",
+      "Arms only wrap",
+      "Seat against wall"
+    ]
+  },
+  {
+    "name": "Dancer Pose",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          40,
+          90
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Standing backbend catching lifted foot behind you.",
+    "benefits": [
+      "Balance",
+      "Quad stretch",
+      "Back body opening"
+    ],
+    "common_mistakes": [
+      "Kicking too hard",
+      "Compressed lumbar",
+      "Gaze down"
+    ],
+    "variations": [
+      "Strap around foot",
+      "Lower kick",
+      "Wall support"
+    ]
+  },
+  {
+    "name": "Plank Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        170,
+        180
+      ]
+    },
+    "description": "Arm balance holding body in one straight line.",
+    "benefits": [
+      "Core strength",
+      "Shoulder stability",
+      "Wrist conditioning"
+    ],
+    "common_mistakes": [
+      "Sagging hips",
+      "Piking hips",
+      "Locked elbows"
+    ],
+    "variations": [
+      "Knees down",
+      "Forearm plank",
+      "Incline plank"
+    ]
+  },
+  {
+    "name": "Side Plank",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        160,
+        180
+      ]
+    },
+    "description": "Lateral arm balance strengthening obliques.",
+    "benefits": [
+      "Oblique strength",
+      "Shoulder stability",
+      "Wrist strength"
+    ],
+    "common_mistakes": [
+      "Dropped hips",
+      "Collapsed shoulder",
+      "Neck tension"
+    ],
+    "variations": [
+      "Knee down",
+      "Forearm variation",
+      "Top foot staggered"
+    ]
+  },
+  {
+    "name": "Cobra Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          150,
+          175
+        ],
+        "right": [
+          150,
+          175
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        110,
+        140
+      ]
+    },
+    "description": "Prone backbend lifting chest with grounded pelvis.",
+    "benefits": [
+      "Spinal extension",
+      "Opens chest",
+      "Strengthens back"
+    ],
+    "common_mistakes": [
+      "Compression in lumbar",
+      "Shoulders at ears",
+      "Locked elbows"
+    ],
+    "variations": [
+      "Baby cobra",
+      "Hands lifted",
+      "Sphinx prep"
+    ]
+  },
+  {
+    "name": "Sphinx Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          90,
+          110
+        ],
+        "right": [
+          90,
+          110
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        120,
+        145
+      ]
+    },
+    "description": "Gentle prone backbend on forearms.",
+    "benefits": [
+      "Mild spinal extension",
+      "Shoulder opening",
+      "Accessible backbend"
+    ],
+    "common_mistakes": [
+      "Dumping into low back",
+      "Elbows too wide",
+      "Chin jutting"
+    ],
+    "variations": [
+      "Block under forearms",
+      "Pelvis padding",
+      "Gaze forward"
+    ]
+  },
+  {
+    "name": "Locust Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        140,
+        165
+      ]
+    },
+    "description": "Prone strengthener lifting chest and legs.",
+    "benefits": [
+      "Posterior chain strength",
+      "Glute activation",
+      "Spinal endurance"
+    ],
+    "common_mistakes": [
+      "Neck overextension",
+      "Only lifting legs",
+      "Held breath"
+    ],
+    "variations": [
+      "Arms back",
+      "Interlaced hands",
+      "One leg at a time"
+    ]
+  },
+  {
+    "name": "Child's Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          30,
+          60
+        ],
+        "right": [
+          30,
+          60
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          30,
+          60
+        ],
+        "right": [
+          30,
+          60
+        ]
+      },
+      "spine": [
+        140,
+        170
+      ]
+    },
+    "description": "Resting kneeling pose folding forward.",
+    "benefits": [
+      "Spinal release",
+      "Hip relaxation",
+      "Stress relief"
+    ],
+    "common_mistakes": [
+      "Knees too wide or narrow",
+      "Tension in neck",
+      "Forced hips down"
+    ],
+    "variations": [
+      "Wide knees",
+      "Arms back",
+      "Bolster under torso"
+    ]
+  },
+  {
+    "name": "Puppy Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          130
+        ],
+        "right": [
+          90,
+          130
+        ]
+      },
+      "spine": [
+        100,
+        130
+      ]
+    },
+    "description": "Kneeling heart opener melting chest toward floor.",
+    "benefits": [
+      "Shoulder opening",
+      "Spinal length",
+      "Calming"
+    ],
+    "common_mistakes": [
+      "Collapsing into low back",
+      "Elbows splaying",
+      "Neck crunch"
+    ],
+    "variations": [
+      "Block under forehead",
+      "Active arms",
+      "Cat-cow prep"
+    ]
+  },
+  {
+    "name": "Cat Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          110
+        ],
+        "right": [
+          90,
+          110
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "spine": [
+        140,
+        170
+      ]
+    },
+    "description": "Spinal flexion on hands and knees.",
+    "benefits": [
+      "Spinal mobility",
+      "Core awareness",
+      "Wrist warm-up"
+    ],
+    "common_mistakes": [
+      "Movement only in neck",
+      "Locked elbows",
+      "Rushed breath"
+    ],
+    "variations": [
+      "Pad under knees",
+      "Slow transitions",
+      "Cow pairing"
+    ]
+  },
+  {
+    "name": "Cow Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          110
+        ],
+        "right": [
+          90,
+          110
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "spine": [
+        70,
+        100
+      ]
+    },
+    "description": "Spinal extension on hands and knees.",
+    "benefits": [
+      "Spinal mobility",
+      "Chest opening",
+      "Core coordination"
+    ],
+    "common_mistakes": [
+      "Overarching lumbar",
+      "Shoulders collapsing",
+      "Jutting chin"
+    ],
+    "variations": [
+      "Neutral neck",
+      "Micro movements",
+      "Cat pairing"
+    ]
+  },
+  {
+    "name": "Bridge Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          110
+        ],
+        "right": [
+          90,
+          110
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          100,
+          140
+        ],
+        "right": [
+          100,
+          140
+        ]
+      },
+      "spine": [
+        120,
+        150
+      ]
+    },
+    "description": "Supine backbend lifting hips toward ceiling.",
+    "benefits": [
+      "Glute strength",
+      "Hip extension",
+      "Chest opening"
+    ],
+    "common_mistakes": [
+      "Knees splaying",
+      "Overarching neck",
+      "Pushing from low back"
+    ],
+    "variations": [
+      "Block between knees",
+      "Supported bridge",
+      "One-leg bridge"
+    ]
+  },
+  {
+    "name": "Wheel Pose",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          100,
+          140
+        ],
+        "right": [
+          100,
+          140
+        ]
+      },
+      "spine": [
+        130,
+        160
+      ]
+    },
+    "description": "Deep supine backbend pressing into full wheel.",
+    "benefits": [
+      "Spinal flexibility",
+      "Shoulder opening",
+      "Leg power"
+    ],
+    "common_mistakes": [
+      "Feet turned out",
+      "Weight in lumbar",
+      "Elbows splaying"
+    ],
+    "variations": [
+      "Bridge prep",
+      "Two blocks",
+      "Spotter assisted"
+    ]
+  },
+  {
+    "name": "Boat Pose",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          90
+        ],
+        "right": [
+          60,
+          90
+        ]
+      },
+      "spine": [
+        60,
+        90
+      ]
+    },
+    "description": "Seated balance lifting legs into a V-shape.",
+    "benefits": [
+      "Core strength",
+      "Hip flexor endurance",
+      "Balance"
+    ],
+    "common_mistakes": [
+      "Rounded spine",
+      "Shrugged shoulders",
+      "Held breath"
+    ],
+    "variations": [
+      "Bent knees",
+      "Hands behind thighs",
+      "Half boat"
+    ]
+  },
+  {
+    "name": "Seated Forward Bend",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          150,
+          180
+        ],
+        "right": [
+          150,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          100
+        ],
+        "right": [
+          60,
+          100
+        ]
+      },
+      "spine": [
+        40,
+        70
+      ]
+    },
+    "description": "Seated fold lengthening hamstrings and spine.",
+    "benefits": [
+      "Hamstring release",
+      "Calming",
+      "Spinal flexion mobility"
+    ],
+    "common_mistakes": [
+      "Pulling with arms",
+      "Rounded from mid back",
+      "Locked knees"
+    ],
+    "variations": [
+      "Strap around feet",
+      "Bent knees",
+      "Bolster on legs"
+    ]
+  },
+  {
+    "name": "Easy Pose",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          90
+        ],
+        "right": [
+          60,
+          90
+        ]
+      },
+      "spine": [
+        85,
+        100
+      ]
+    },
+    "description": "Comfortable cross-legged seat for meditation.",
+    "benefits": [
+      "Hip opening",
+      "Grounding",
+      "Breath focus"
+    ],
+    "common_mistakes": [
+      "Slumped spine",
+      "Knees high off floor",
+      "Crossed ankles"
+    ],
+    "variations": [
+      "Bolster under seat",
+      "Wall support",
+      "Half lotus prep"
+    ]
+  },
+  {
+    "name": "Lotus Pose",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          90
+        ],
+        "right": [
+          60,
+          90
+        ]
+      },
+      "spine": [
+        85,
+        100
+      ]
+    },
+    "description": "Deep hip opener with feet on opposite thighs.",
+    "benefits": [
+      "Hip mobility",
+      "Meditation seat",
+      "Ankle flexibility"
+    ],
+    "common_mistakes": [
+      "Forcing knees down",
+      "Ankle pain",
+      "Rounded spine"
+    ],
+    "variations": [
+      "Half lotus",
+      "Bolster under hips",
+      "Ankle padding"
+    ]
+  },
+  {
+    "name": "Camel Pose",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          110
+        ],
+        "right": [
+          90,
+          110
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          100,
+          140
+        ],
+        "right": [
+          100,
+          140
+        ]
+      },
+      "spine": [
+        130,
+        160
+      ]
+    },
+    "description": "Kneeling backbend reaching for heels.",
+    "benefits": [
+      "Front body opening",
+      "Spinal extension",
+      "Hip flexor stretch"
+    ],
+    "common_mistakes": [
+      "Compression in lumbar",
+      "Head dropped back",
+      "Knees too wide"
+    ],
+    "variations": [
+      "Hands on lower back",
+      "Toes tucked",
+      "Blocks outside ankles"
+    ]
+  },
+  {
+    "name": "Fish Pose",
+    "difficulty": "Intermediate",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        120,
+        150
+      ]
+    },
+    "description": "Supine chest opener with lifted heart.",
+    "benefits": [
+      "Chest opening",
+      "Throat stretch",
+      "Upper back mobility"
+    ],
+    "common_mistakes": [
+      "Weight on head",
+      "Jaw tension",
+      "Lower back pinch"
+    ],
+    "variations": [
+      "Bolster under back",
+      "Blocks under head",
+      "Supported fish"
+    ]
+  },
+  {
+    "name": "Shoulder Stand",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        140,
+        170
+      ]
+    },
+    "description": "Inverted pose with weight on shoulders and lifted legs.",
+    "benefits": [
+      "Circulation",
+      "Core control",
+      "Thyroid stimulation"
+    ],
+    "common_mistakes": [
+      "Weight on neck",
+      "Bent spine",
+      "Knees over face"
+    ],
+    "variations": [
+      "Legs on wall",
+      "Blanket under shoulders",
+      "Half shoulderstand"
+    ]
+  },
+  {
+    "name": "Headstand",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        150,
+        180
+      ]
+    },
+    "description": "Full inversion balancing on forearms and crown.",
+    "benefits": [
+      "Focus",
+      "Shoulder stability",
+      "Core strength"
+    ],
+    "common_mistakes": [
+      "Too much neck pressure",
+      "Banana back",
+      "Kicking up"
+    ],
+    "variations": [
+      "Dolphin prep",
+      "Wall support",
+      "Tripod variation"
+    ]
+  },
+  {
+    "name": "Crow Pose",
+    "difficulty": "Advanced",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          90,
+          130
+        ],
+        "right": [
+          90,
+          130
+        ]
+      },
+      "spine": [
+        90,
+        120
+      ]
+    },
+    "description": "Arm balance resting knees on triceps.",
+    "benefits": [
+      "Arm and core strength",
+      "Balance",
+      "Wrist conditioning"
+    ],
+    "common_mistakes": [
+      "Elbows splaying",
+      "Fear dump forward",
+      "Gaze down"
+    ],
+    "variations": [
+      "Blocks under feet",
+      "Pillow in front",
+      "One foot lifted"
+    ]
+  },
+  {
+    "name": "Happy Baby",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          100
+        ],
+        "right": [
+          60,
+          100
+        ]
+      },
+      "spine": [
+        80,
+        110
+      ]
+    },
+    "description": "Supine hip opener holding feet with bent knees.",
+    "benefits": [
+      "Hip release",
+      "Lower back ease",
+      "Playful mobility"
+    ],
+    "common_mistakes": [
+      "Lifting shoulders",
+      "Forcing knees wide",
+      "Neck tension"
+    ],
+    "variations": [
+      "Strap around feet",
+      "One leg at a time",
+      "Bolster under head"
+    ]
+  },
+  {
+    "name": "Supine Twist",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          90,
+          120
+        ],
+        "right": [
+          90,
+          120
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          60,
+          100
+        ],
+        "right": [
+          60,
+          100
+        ]
+      },
+      "spine": [
+        70,
+        100
+      ]
+    },
+    "description": "Reclining spinal twist releasing tension.",
+    "benefits": [
+      "Spinal rotation",
+      "Lower back relief",
+      "Hip stretch"
+    ],
+    "common_mistakes": [
+      "Forced knees down",
+      "Opposite shoulder lifting",
+      "Rushed entry"
+    ],
+    "variations": [
+      "Knee bolster",
+      "Eagle legs",
+      "Gentle hold"
+    ]
+  },
+  {
+    "name": "Sun Salutation A",
+    "difficulty": "Beginner",
+    "ideal_joint_angles": {
+      "knee": {
+        "left": [
+          175,
+          180
+        ],
+        "right": [
+          175,
+          180
+        ]
+      },
+      "elbow": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "shoulder": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "hip": {
+        "left": [
+          170,
+          180
+        ],
+        "right": [
+          170,
+          180
+        ]
+      },
+      "spine": [
+        85,
+        95
+      ]
+    },
+    "description": "Classic vinyasa flow linking breath with movement.",
+    "benefits": [
+      "Cardiovascular warm-up",
+      "Full-body mobility",
+      "Breath coordination"
+    ],
+    "common_mistakes": [
+      "Rushing transitions",
+      "Collapsed plank",
+      "Heels lifting in dog"
+    ],
+    "variations": [
+      "Knee-down chaturanga",
+      "Slow pace",
+      "Wall dog"
+    ]
+  }
+]
