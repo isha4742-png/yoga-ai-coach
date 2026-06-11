@@ -3,11 +3,18 @@
 from __future__ import annotations
 
 import os
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-ASSETS_DIR = Path(__file__).resolve().parent / "assets"
+if getattr(sys, "frozen", False):
+    # Frozen exe: package dir is a read-only temp dir; write next to the exe.
+    from app_paths import data_path
+
+    ASSETS_DIR = Path(data_path("auth_assets"))
+else:
+    ASSETS_DIR = Path(__file__).resolve().parent / "assets"
 HERO_PATH = ASSETS_DIR / "auth_hero.png"
 LOGO_PATH = ASSETS_DIR / "auth_logo.png"
 

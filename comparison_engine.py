@@ -54,8 +54,12 @@ class ComparisonEngine:
         "spine": "Spine",
     }
 
-    def __init__(self, reference_path: str = "config/reference_pose_landmarks.json"):
-        self.reference_path = reference_path
+    def __init__(self, reference_path: str = None):
+        from app_paths import resource_path
+
+        self.reference_path = reference_path or resource_path(
+            os.path.join("config", "reference_pose_landmarks.json")
+        )
         self._reference_data = self._load_reference_data()
 
     def _load_reference_data(self) -> Dict:

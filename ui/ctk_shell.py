@@ -22,6 +22,7 @@ class ModernYogaShell:
 
     NAV_ITEMS = [
         ("dashboard", "Dashboard"),
+        ("plan", "My Plan"),
         ("live", "Live Trainer"),
         ("analytics", "Analytics"),
         ("history", "History"),
@@ -120,11 +121,91 @@ class ModernYogaShell:
 
     def _build_pages(self) -> None:
         self._build_dashboard_page()
+        self._build_plan_page()
         self._build_live_page()
         self._build_analytics_page()
         self._build_history_page()
         self._build_coach_page()
         self._build_settings_page()
+
+    def _build_plan_page(self) -> None:
+        from wellness_plan import GOALS, LEVELS, MINUTES_OPTIONS
+
+        page = self._page_shell("plan", "My Plan", "Your goal, your personalized practice")
+        body = ctk.CTkFrame(page, fg_color="transparent")
+        body.pack(fill=ctk.BOTH, expand=True, padx=16, pady=(0, 16))
+        body.grid_columnconfigure(1, weight=1)
+        body.grid_rowconfigure(0, weight=1)
+
+        # Left: goal questionnaire
+        form = self._card(body)
+        form.grid(row=0, column=0, sticky="ns", padx=(0, 8))
+        ctk.CTkLabel(
+            form, text="Tell us about you", text_color=self.theme["text"],
+            font=ctk.CTkFont(size=16, weight="bold"),
+        ).pack(anchor=ctk.W, padx=18, pady=(16, 4))
+        ctk.CTkLabel(
+            form, text="We'll build a plan around your answers",
+            text_color=self.theme["text_muted"], font=ctk.CTkFont(size=12),
+        ).pack(anchor=ctk.W, padx=18, pady=(0, 14))
+
+        ctk.CTkLabel(
+            form, text="Why are you doing yoga?", text_color=self.theme["text"],
+            font=ctk.CTkFont(weight="bold"),
+        ).pack(anchor=ctk.W, padx=18, pady=(4, 2))
+        self.widgets["plan_goal_var"] = ctk.StringVar(value=GOALS[0])
+        ctk.CTkComboBox(
+            form, variable=self.widgets["plan_goal_var"], values=GOALS, width=260,
+        ).pack(anchor=ctk.W, padx=18, pady=(0, 12))
+
+        ctk.CTkLabel(
+            form, text="Your experience level", text_color=self.theme["text"],
+            font=ctk.CTkFont(weight="bold"),
+        ).pack(anchor=ctk.W, padx=18, pady=(4, 2))
+        self.widgets["plan_level_var"] = ctk.StringVar(value=LEVELS[0])
+        ctk.CTkSegmentedButton(
+            form, values=LEVELS, variable=self.widgets["plan_level_var"],
+        ).pack(anchor=ctk.W, padx=18, pady=(0, 12))
+
+        ctk.CTkLabel(
+            form, text="Minutes per day", text_color=self.theme["text"],
+            font=ctk.CTkFont(weight="bold"),
+        ).pack(anchor=ctk.W, padx=18, pady=(4, 2))
+        self.widgets["plan_minutes_var"] = ctk.StringVar(value="20")
+        ctk.CTkSegmentedButton(
+            form, values=[str(m) for m in MINUTES_OPTIONS],
+            variable=self.widgets["plan_minutes_var"],
+        ).pack(anchor=ctk.W, padx=18, pady=(0, 16))
+
+        ctk.CTkButton(
+            form, text="Create My Plan", fg_color=self.theme["purple"], height=40,
+            command=lambda: self._call("generate_wellness_plan"),
+        ).pack(fill=ctk.X, padx=18, pady=(4, 8))
+        self.widgets["plan_start_btn"] = ctk.CTkButton(
+            form, text="Start Guided Practice", fg_color=self.theme["success"],
+            height=40, state=ctk.DISABLED,
+            command=lambda: self._call("start_plan_guided_practice"),
+        )
+        self.widgets["plan_start_btn"].pack(fill=ctk.X, padx=18, pady=(0, 18))
+
+        # Right: plan display
+        plan_card = self._card(body)
+        plan_card.grid(row=0, column=1, sticky="nsew")
+        ctk.CTkLabel(
+            plan_card, text="Your Plan", text_color=self.theme["success"],
+            font=ctk.CTkFont(size=16, weight="bold"),
+        ).pack(anchor=ctk.W, padx=18, pady=(16, 6))
+        self.widgets["plan_text_box"] = ctk.CTkTextbox(
+            plan_card, fg_color=self.theme["surface"],
+            font=ctk.CTkFont(family="Consolas", size=13), wrap="word",
+        )
+        self.widgets["plan_text_box"].pack(fill=ctk.BOTH, expand=True, padx=18, pady=(0, 18))
+        self.widgets["plan_text_box"].insert(
+            "0.0",
+            "No plan yet.\n\nAnswer the questions on the left and press "
+            "'Create My Plan' to get your personalized yoga plan.",
+        )
+        self.widgets["plan_text_box"].configure(state=ctk.DISABLED)
 
     def _build_dashboard_page(self) -> None:
         page = self._page_shell("dashboard", "Dashboard", "Progress & personalized plan")
@@ -457,6 +538,7 @@ class ModernYogaShell:
         page = self._page_shell("settings", "Settings", "Preferences & account")
         scroll = ctk.CTkScrollableFrame(page, fg_color="transparent")
         scroll.pack(fill=ctk.BOTH, expand=True, padx=16, pady=(0, 16))
+        self.widgets["settings_scroll"] = scroll
 
         audio_card = self._card(scroll)
         audio_card.pack(fill=ctk.X, pady=8, padx=8)
@@ -488,10 +570,71 @@ class ModernYogaShell:
             command=lambda v: self._call("switch_theme", v),
         ).pack(fill=ctk.X, padx=16, pady=(0, 14))
 
-        ctk.CTkButton(
+        self.widgets["logout_btn"] = ctk.CTkButton(
             scroll, text="Log Out", fg_color=self.theme["danger"], height=40,
             command=lambda: self._call("logout"),
-        ).pack(fill=ctk.X, padx=8, pady=20)
+        )
+        self.widgets["logout_btn"].pack(fill=ctk.X, padx=8, pady=20)
+
+    def build_account_section(self, user: dict) -> None:
+        """Add account info card and, for admins, the user management panel."""
+        scroll = self.widgets.get("settings_scroll")
+        logout_btn = self.widgets.get("logout_btn")
+        if not scroll:
+            return
+        role = user.get("role", "user")
+
+        account_card = self._card(scroll)
+        account_card.pack(fill=ctk.X, pady=8, padx=8, before=logout_btn)
+        ctk.CTkLabel(
+            account_card, text="Account", text_color=self.theme["text"],
+            font=ctk.CTkFont(weight="bold"),
+        ).pack(anchor=ctk.W, padx=16, pady=(14, 4))
+        ctk.CTkLabel(
+            account_card,
+            text=f"{user.get('name', 'User')}  ·  {user.get('email', '')}",
+            text_color=self.theme["text_muted"],
+        ).pack(anchor=ctk.W, padx=16)
+        ctk.CTkLabel(
+            account_card,
+            text=f"Role: {role.upper()}",
+            text_color=self.theme["success"] if role == "admin" else self.theme["text_muted"],
+            font=ctk.CTkFont(size=12, weight="bold"),
+        ).pack(anchor=ctk.W, padx=16, pady=(2, 14))
+
+        if role != "admin":
+            return
+
+        admin_card = self._card(scroll)
+        admin_card.pack(fill=ctk.X, pady=8, padx=8, before=logout_btn)
+        ctk.CTkLabel(
+            admin_card, text="User Management (Admin)", text_color=self.theme["warning"],
+            font=ctk.CTkFont(weight="bold"),
+        ).pack(anchor=ctk.W, padx=16, pady=(14, 8))
+
+        self.widgets["admin_users_box"] = ctk.CTkTextbox(
+            admin_card, height=140, fg_color=self.theme["surface"],
+            font=ctk.CTkFont(family="Consolas", size=12), state="disabled",
+        )
+        self.widgets["admin_users_box"].pack(fill=ctk.X, padx=16, pady=(0, 8))
+
+        self.widgets["admin_email_entry"] = ctk.CTkEntry(
+            admin_card, placeholder_text="user@example.com",
+        )
+        self.widgets["admin_email_entry"].pack(fill=ctk.X, padx=16, pady=(0, 8))
+
+        btn_row = ctk.CTkFrame(admin_card, fg_color="transparent")
+        btn_row.pack(fill=ctk.X, padx=16, pady=(0, 14))
+        for text, method, color in [
+            ("Refresh", "admin_refresh_users", self.theme["accent"]),
+            ("Make Admin", "admin_promote_user", self.theme["success"]),
+            ("Make User", "admin_demote_user", self.theme["sidebar_hover"]),
+            ("Delete", "admin_delete_user", self.theme["danger"]),
+        ]:
+            ctk.CTkButton(
+                btn_row, text=text, fg_color=color, width=100,
+                command=lambda m=method: self._call(m),
+            ).pack(side=ctk.LEFT, padx=4, expand=True, fill=ctk.X)
 
     def show_page(self, page_id: str) -> None:
         self._active_page = page_id
@@ -597,11 +740,16 @@ class ModernYogaApp:
         from app import YogaAIApp
 
         user_email = self.user.get("email")
+        user_role = self.user.get("role", "user")
         self.controller = YogaAIApp(
-            root, on_logout=on_logout, ui_adapter=self.adapter, user_email=user_email
+            root, on_logout=on_logout, ui_adapter=self.adapter,
+            user_email=user_email, user_role=user_role,
         )
         self.adapter.bind_controller(self.controller)
         self.controller.ui_adapter = self.adapter
+        self.shell.build_account_section(self.user)
+        if user_role == "admin":
+            self.controller.admin_refresh_users()
 
         names = self.controller.pose_library.get_all_pose_names()
         self.shell.set_pose_combo_values(names)
@@ -610,7 +758,9 @@ class ModernYogaApp:
         self.controller._on_audio_volume_change(80)
         self.controller._on_audio_frequency_change(3)
 
-        self.shell.show_page("live")
+        # First login: ask for the user's goal; returning users land on Live.
+        has_plan = self.controller.load_saved_plan()
+        self.shell.show_page("live" if has_plan else "plan")
         self._refresh_dashboard()
         self._refresh_coach()
 

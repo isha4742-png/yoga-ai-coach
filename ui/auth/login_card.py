@@ -16,6 +16,7 @@ from ui.auth.components import (
 )
 from ui.auth.constants import AUTH_COLORS
 from ui.auth.service import (
+    AccountLockedError,
     authenticate,
     load_remembered_email,
     save_remembered_email,
@@ -151,7 +152,14 @@ class LoginCard(GlassCard):
         if not validate_email(email):
             messagebox.showerror("Invalid Email", "Please enter a valid email address.")
             return
-        user = authenticate(email, password)
+        try:
+            user = authenticate(email, password)
+        except AccountLockedError as exc:
+            messagebox.showerror(
+                "Account Locked",
+                f"Too many failed attempts.\n\nPlease wait {exc.seconds_left} seconds and try again.",
+            )
+            return
         if not user:
             messagebox.showerror("Login Failed", "Invalid email or password.")
             return

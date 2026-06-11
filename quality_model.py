@@ -30,7 +30,12 @@ from sklearn.preprocessing import StandardScaler
 from pose_rules import POSE_RULES, get_angle_deviation
 
 MODEL_FILENAME = "pose_quality_model.joblib"
-MODEL_PATH = os.path.join(os.path.dirname(__file__), MODEL_FILENAME)
+try:
+    from app_paths import data_path
+
+    MODEL_PATH = data_path(MODEL_FILENAME)
+except ImportError:
+    MODEL_PATH = os.path.join(os.path.dirname(__file__), MODEL_FILENAME)
 
 LANDMARK_KEYS = [
     "nose",

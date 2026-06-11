@@ -9,7 +9,12 @@ from tkinter import messagebox
 
 from ui.auth.components import CustomInputField, GlassCard, GradientButton, GradientLabel
 from ui.auth.constants import AUTH_COLORS
-from ui.auth.service import email_exists, register_user, validate_email
+from ui.auth.service import (
+    email_exists,
+    register_user,
+    validate_email,
+    validate_password_strength,
+)
 
 
 class SignUpCard(GlassCard):
@@ -94,6 +99,10 @@ class SignUpCard(GlassCard):
             return
         if not validate_email(email):
             messagebox.showerror("Invalid Email", "Please enter a valid email address.")
+            return
+        ok, msg = validate_password_strength(password)
+        if not ok:
+            messagebox.showwarning("Weak Password", msg)
             return
         if password != confirm:
             messagebox.showerror("Password Mismatch", "Passwords do not match.")

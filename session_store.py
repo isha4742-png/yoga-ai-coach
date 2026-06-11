@@ -12,12 +12,14 @@ import sqlite3
 from datetime import datetime
 from typing import Dict, List, Optional
 
+from app_paths import data_path
+
 
 class SessionStore:
     """Repository for recorded session headers and frame-level snapshots."""
 
-    def __init__(self, db_path: str = "yoga_progress.db"):
-        self.db_path = db_path
+    def __init__(self, db_path: str = None):
+        self.db_path = db_path or data_path("yoga_progress.db")
         self._initialize_schema()
 
     def _connect(self) -> sqlite3.Connection:

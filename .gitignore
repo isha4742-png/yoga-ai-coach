@@ -18,3 +18,15 @@ users.json
 *.db
 progress.db
 sessions.db
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Windows backup copies (never commit these)
+* - Copy/
+* - Copy.*
+
+# Archives / local exports
+README.zip
+*.zip

@@ -48,12 +48,15 @@ from voice_ai.conversation_manager import ConversationManager, VoiceCoachSession
 
 
 class YogaAIApp:
-    def __init__(self, root, on_logout=None, ui_adapter=None, user_email=None):
+    def __init__(
+        self, root, on_logout=None, ui_adapter=None, user_email=None, user_role="user"
+    ):
         """Initialize the main application"""
         self.root = root
         self.on_logout = on_logout
         self.ui_adapter = ui_adapter
         self.user_email = user_email
+        self.user_role = user_role or "user"
         if self.ui_adapter is None:
             self.root.title("Yoga AI - Pose Detection & Correction")
             self.root.geometry("1200x900")
@@ -1659,6 +1662,86 @@ class YogaAIApp:
         if self.ui_adapter:
             self.ui_adapter.update_dashboard(stats, "\n".join(lines), rec_text, rec_report)
 
+    # ---- Wellness plan (goal-based recommendations) ----
+
+    def _show_plan_text(self, text: str) -> None:
+        box = self.ui_adapter.shell.widgets.get("plan_text_box") if self.ui_adapter else None
+        if not box:
+            return
+        box.configure(state="normal")
+        box.delete("0.0", "end")
+        box.insert("0.0", text)
+        box.configure(state="disabled")
+
+    def generate_wellness_plan(self) -> None:
+        """Build and display a plan from the questionnaire; save to profile."""
+        if not self.ui_adapter:
+            return
+        from wellness_plan import build_plan, format_plan_text
+
+        w = self.ui_adapter.shell.widgets
+        goal = w["plan_goal_var"].get()
+        level = w["plan_level_var"].get()
+        minutes = int(w["plan_minutes_var"].get())
+
+        plan = build_plan(goal, level, minutes)
+        self._active_plan = plan
+        self._show_plan_text(format_plan_text(plan))
+
+        start_btn = w.get("plan_start_btn")
+        if start_btn:
+            start_btn.configure(state="normal")
+
+        if self.user_email:
+            from ui.auth.service import save_user_profile
+
+            save_user_profile(
+                self.user_email,
+                {"goal": goal, "level": level, "minutes": minutes},
+            )
+
+    def load_saved_plan(self) -> bool:
+        """Restore the saved plan on login. Returns True if a profile exists."""
+        if not self.ui_adapter or not self.user_email:
+            return False
+        from ui.auth.service import get_user_profile
+
+        profile = get_user_profile(self.user_email)
+        if not profile.get("goal"):
+            return False
+
+        from wellness_plan import build_plan, format_plan_text
+
+        w = self.ui_adapter.shell.widgets
+        w["plan_goal_var"].set(profile["goal"])
+        w["plan_level_var"].set(profile.get("level", "Beginner"))
+        w["plan_minutes_var"].set(str(profile.get("minutes", 20)))
+
+        plan = build_plan(
+            profile["goal"], profile.get("level", "Beginner"), profile.get("minutes", 20)
+        )
+        self._active_plan = plan
+        self._show_plan_text(format_plan_text(plan))
+        start_btn = w.get("plan_start_btn")
+        if start_btn:
+            start_btn.configure(state="normal")
+        return True
+
+    def start_plan_guided_practice(self) -> None:
+        """Use the plan's poses as the guided session flow on Live Trainer."""
+        plan = getattr(self, "_active_plan", None)
+        if not plan:
+            messagebox.showinfo("My Plan", "Create your plan first.")
+            return
+        self.guided_flow = [name for name, _hold in plan["main"]]
+        self.target_hold_time = float(plan["main"][0][1])
+        if self.ui_adapter:
+            self.ui_adapter.navigate("live")
+        if not self.is_camera_running:
+            self.start_webcam()
+        if self.is_camera_running and not self.guided_mode_active:
+            self.toggle_guided_session()
+
     def _on_voice_coach_status(self, status: str) -> None:
         if self.ui_adapter:
             self.root.after(0, lambda: self.ui_adapter.update_voice_coach_status(status))
@@ -1719,6 +1802,81 @@ class YogaAIApp:
 
     def logout(self) -> None:
         self.on_closing()
+
+    # ---- Authorization: admin user management ----
+
+    def _require_admin(self) -> bool:
+        """Authorization guard for admin-only actions."""
+        if self.user_role == "admin":
+            return True
+        messagebox.showerror(
+            "Access Denied",
+            "Administrator privileges are required for this action.",
+        )
+        return False
+
+    def _admin_target_email(self) -> str:
+        entry = self.ui_adapter.shell.widgets.get("admin_email_entry") if self.ui_adapter else None
+        return entry.get().strip().lower() if entry else ""
+
+    def admin_refresh_users(self) -> None:
+        """Populate the admin panel with all registered accounts."""
+        if not self._require_admin() or not self.ui_adapter:
+            return
+        from ui.auth.service import list_users
+
+        box = self.ui_adapter.shell.widgets.get("admin_users_box")
+        if not box:
+            return
+        lines = [f"{'ROLE':<8} {'EMAIL':<34} NAME"]
+        lines.append("-" * 60)
+        for u in list_users():
+            lines.append(f"{u['role']:<8} {u['email']:<34} {u['name']}")
+        box.configure(state="normal")
+        box.delete("0.0", "end")
+        box.insert("0.0", "\n".join(lines))
+        box.configure(state="disabled")
+
+    def _admin_change_role(self, role: str) -> None:
+        if not self._require_admin():
+            return
+        from ui.auth.service import set_user_role
+
+        email = self._admin_target_email()
+        if not email:
+            messagebox.showwarning("User Management", "Enter the user's email first.")
+            return
+        ok, msg = set_user_role(email, role)
+        (messagebox.showinfo if ok else messagebox.showerror)("User Management", msg)
+        if ok:
+            self.admin_refresh_users()
+
+    def admin_promote_user(self) -> None:
+        self._admin_change_role("admin")
+
+    def admin_demote_user(self) -> None:
+        self._admin_change_role("user")
+
+    def admin_delete_user(self) -> None:
+        if not self._require_admin():
+            return
+        from ui.auth.service import delete_user
+
+        email = self._admin_target_email()
+        if not email:
+            messagebox.showwarning("User Management", "Enter the user's email first.")
+            return
+        if email == (self.user_email or "").lower():
+            messagebox.showerror("User Management", "You cannot delete your own account while signed in.")
+            return
+        if not messagebox.askyesno(
+            "Confirm Delete", f"Delete account '{email}'?\n\nThis cannot be undone."
+        ):
+            return
+        ok, msg = delete_user(email)
+        (messagebox.showinfo if ok else messagebox.showerror)("User Management", msg)
+        if ok:
+            self.admin_refresh_users()
 
     def open_progress_dashboard(self):
         """Open dashboard showing session metrics and trend data."""
@@ -1919,7 +2077,9 @@ class YogaAIApp:
                     fg="#2ecc71",
                 )
             self.pose_var.set(self.guided_flow[0])
-        self.audio_feedback.speak("Guided session started. Begin with Mountain Pose.")
+        self.audio_feedback.speak(
+            f"Guided session started. Begin with {self.guided_flow[0]}."
+        )
 
     def _run_guided_step(self, detected_pose, confidence):
         """Advance guided flow based on hold completion and transition timing."""

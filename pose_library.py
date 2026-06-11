@@ -12,14 +12,17 @@ import json
 import os
 from typing import Dict, List, Optional
 
+from app_paths import resource_path
 from pose_rules import POSE_RULES
 
 
 class PoseLibrary:
     """Load and query structured yoga pose definitions."""
 
-    def __init__(self, pose_file: str = "config/pose_library.json"):
-        self.pose_file = pose_file
+    def __init__(self, pose_file: str = None):
+        self.pose_file = pose_file or resource_path(
+            os.path.join("config", "pose_library.json")
+        )
         self._poses = self._load_pose_data()
 
     def _load_pose_data(self) -> List[Dict]:

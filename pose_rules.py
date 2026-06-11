@@ -10,7 +10,12 @@ import json
 import os
 from typing import Any, Dict, List, Optional, Tuple
 
-_CONFIG_PATH = os.path.join(os.path.dirname(__file__), "config", "pose_library.json")
+try:
+    from app_paths import resource_path
+
+    _CONFIG_PATH = resource_path(os.path.join("config", "pose_library.json"))
+except ImportError:
+    _CONFIG_PATH = os.path.join(os.path.dirname(__file__), "config", "pose_library.json")
 
 
 def _to_tuple(value: Any) -> Any:

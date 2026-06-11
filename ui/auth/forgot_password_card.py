@@ -9,7 +9,12 @@ from tkinter import messagebox
 
 from ui.auth.components import CustomInputField, GlassCard, GradientButton, GradientLabel
 from ui.auth.constants import AUTH_COLORS
-from ui.auth.service import email_exists, reset_password, validate_email
+from ui.auth.service import (
+    email_exists,
+    reset_password,
+    validate_email,
+    validate_password_strength,
+)
 
 
 class ForgotPasswordCard(GlassCard):
@@ -116,11 +121,9 @@ class ForgotPasswordCard(GlassCard):
                 "Please check the email or create a new account.",
             )
             return
-        if len(password) < 4:
-            messagebox.showwarning(
-                "Weak Password",
-                "Password must be at least 4 characters long.",
-            )
+        ok, msg = validate_password_strength(password)
+        if not ok:
+            messagebox.showwarning("Weak Password", msg)
             return
         if password != confirm:
             messagebox.showerror("Password Mismatch", "Passwords do not match.")
