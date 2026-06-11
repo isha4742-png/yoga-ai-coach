@@ -1777,7 +1777,7 @@ class YogaAIApp:
         insights = "\n".join(f"• {x}\n" for x in report.get("insights", [])) or self.coach_engine.format_dashboard_text(report)
         recs = self.coach_engine.format_recommendations_text(report)
         if self.ui_adapter:
-            self.ui_adapter.update_coach(insights, recs)
+            self.ui_adapter.update_coach(insights, recs, report=report)
             self._sync_voice_coach_status()
 
     def _sync_voice_coach_status(self) -> None:
@@ -1787,16 +1787,15 @@ class YogaAIApp:
         stt = self.voice_coach_session.manager.stt
         if stt.is_available:
             self.ui_adapter.update_voice_coach_status(
-                "Ready — tap Ask with Voice or type below"
+                "Online — ready to help"
             )
         else:
-            self.ui_adapter.update_voice_coach_status(stt.unavailable_reason)
+            self.ui_adapter.update_voice_coach_status(
+                f"Voice unavailable — {stt.unavailable_reason}"
+            )
 
     def switch_theme(self, theme_name: str) -> None:
         """Switch light/dark theme (UI only)."""
-        if hasattr(self.root, "destroy"):
-            pass
-        ctk = __import__("customtkinter")
         if self.ui_adapter:
             self.ui_adapter.shell.apply_theme(theme_name)
 
